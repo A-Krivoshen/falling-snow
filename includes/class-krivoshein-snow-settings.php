@@ -555,7 +555,7 @@ class Krivoshein_Snow_Settings {
 	 * @param string $type    success|error.
 	 */
 	private static function redirect_notice( $message, $type ) {
-		add_settings_error( 'krivoshein_snow', 'krivoshein_snow_notice', $message, $type );
+		add_settings_error( 'krivoshein_snow', 'krivoshein_snow_notice', esc_html( $message ), $type );
 		set_transient( 'settings_errors', get_settings_errors(), 30 );
 		wp_safe_redirect( admin_url( 'options-general.php?page=krivoshein-snow&settings-updated=true' ) );
 		exit;

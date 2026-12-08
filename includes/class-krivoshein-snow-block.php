@@ -43,8 +43,10 @@ class Krivoshein_Snow_Block {
 	 * @return string
 	 */
 	public static function render( $attributes, $content ) {
+		$inner = wp_kses_post( do_shortcode( (string) $content ) );
+
 		if ( ! Krivoshein_Snow_Frontend::effect_enabled() ) {
-			return $content;
+			return $inner;
 		}
 
 		$density = isset( $attributes['density'] ) ? (string) $attributes['density'] : 'normal';
@@ -61,6 +63,6 @@ class Krivoshein_Snow_Block {
 			)
 		);
 
-		return '<div ' . $wrapper . '><canvas class="krivoshein-snow-canvas" aria-hidden="true"></canvas><div class="krivoshein-snow-block__content">' . $content . '</div></div>';
+		return '<div ' . $wrapper . '><canvas class="krivoshein-snow-canvas" aria-hidden="true"></canvas><div class="krivoshein-snow-block__content">' . $inner . '</div></div>';
 	}
 }

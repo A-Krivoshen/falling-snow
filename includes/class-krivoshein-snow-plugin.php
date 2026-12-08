@@ -25,8 +25,8 @@ class Krivoshein_Snow_Plugin {
 	 * Register hooks.
 	 */
 	public static function init() {
-		add_action( 'init', array( __CLASS__, 'load_textdomain' ) );
 		add_action( 'init', array( 'Krivoshein_Snow_Block', 'register' ) );
+		add_action( 'init', array( 'Krivoshein_Snow_Frontend', 'register_assets' ) );
 		add_action( 'admin_init', array( 'Krivoshein_Snow_Settings', 'register' ) );
 		add_action( 'admin_menu', array( __CLASS__, 'menu' ) );
 		add_action( 'admin_enqueue_scripts', array( __CLASS__, 'admin_assets' ) );
@@ -35,16 +35,8 @@ class Krivoshein_Snow_Plugin {
 		add_action( 'admin_post_krivoshein_snow_export', array( 'Krivoshein_Snow_Settings', 'handle_export' ) );
 		add_action( 'admin_post_krivoshein_snow_import', array( 'Krivoshein_Snow_Settings', 'handle_import' ) );
 
-		add_action( 'wp_enqueue_scripts', array( 'Krivoshein_Snow_Frontend', 'register_assets' ) );
 		add_action( 'wp_enqueue_scripts', array( 'Krivoshein_Snow_Frontend', 'enqueue_screen' ) );
 		add_shortcode( 'krivoshein_snow', array( 'Krivoshein_Snow_Frontend', 'shortcode' ) );
-	}
-
-	/**
-	 * Load translations on init, not before.
-	 */
-	public static function load_textdomain() {
-		load_plugin_textdomain( 'krivoshein-falling-snow', false, dirname( plugin_basename( KRIVOSHEIN_SNOW_FILE ) ) . '/languages' );
 	}
 
 	/**

@@ -99,19 +99,23 @@ class Krivoshein_Snow_Frontend {
 	 * Enqueue assets and attach the config once.
 	 */
 	public static function enqueue() {
+		// Block themes can render post content before wp_enqueue_scripts.
+		self::register_assets();
 		wp_enqueue_style( 'krivoshein-snow' );
 		wp_enqueue_script( 'krivoshein-snow' );
 
 		if ( self::$configured ) {
 			return;
 		}
-		self::$configured = true;
 
-		wp_add_inline_script(
+		$added = wp_add_inline_script(
 			'krivoshein-snow',
 			'window.krivosheinSnowConfig = ' . wp_json_encode( self::config() ) . ';',
 			'before'
 		);
+		if ( $added ) {
+			self::$configured = true;
+		}
 	}
 
 	/**
@@ -122,8 +126,10 @@ class Krivoshein_Snow_Frontend {
 	 * @return string
 	 */
 	public static function shortcode( $atts, $content = '' ) {
+		$inner = wp_kses_post( do_shortcode( (string) $content ) );
+
 		if ( ! self::effect_enabled() ) {
-			return do_shortcode( (string) $content );
+			return $inner;
 		}
 
 		$atts = shortcode_atts(
@@ -137,7 +143,7 @@ class Krivoshein_Snow_Frontend {
 		$density = in_array( $atts['density'], array( 'low', 'normal', 'high' ), true ) ? $atts['density'] : 'normal';
 		self::enqueue();
 
-		return '<div class="krivoshein-snow-block" data-density="' . esc_attr( $density ) . '"><canvas class="krivoshein-snow-canvas" aria-hidden="true"></canvas><div class="krivoshein-snow-block__content">' . wp_kses_post( do_shortcode( (string) $content ) ) . '</div></div>';
+		return '<div class="krivoshein-snow-block" data-density="' . esc_attr( $density ) . '"><canvas class="krivoshein-snow-canvas" aria-hidden="true"></canvas><div class="krivoshein-snow-block__content">' . $inner . '</div></div>';
 	}
 
 	/**

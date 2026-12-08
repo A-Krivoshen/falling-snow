@@ -26,6 +26,10 @@ for ($i = 0; $i < $zip->numFiles; $i++) {
 		$headers++;
 		echo "header: $name\n";
 	}
+	if (preg_match("/\\.(po|mo)$/", $name)) {
+		fwrite(STDERR, "translation file in package: $name\n");
+		exit(1);
+	}
 }
 echo "bytes: " . filesize($path) . "\n";
 if ($headers !== 1) {

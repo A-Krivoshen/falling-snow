@@ -15,3 +15,5 @@ phpcs.xml
 .phpcs-cache
 *.zip
 .DS_Store
+*.mo
+*.po

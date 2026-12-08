@@ -2,9 +2,9 @@
 Contributors: alekseyweb
 Tags: snow, christmas, winter, holiday, gutenberg
 Requires at least: 6.2
-Tested up to: 7.1
+Tested up to: 7.2
 Requires PHP: 7.4
-Stable tag: 2.0.0
+Stable tag: 2.0.1
 License: GPLv2 or later
 License URI: https://www.gnu.org/licenses/gpl-2.0.html
 
@@ -20,7 +20,7 @@ Where it shows is up to you: the whole site, the front page, a list of pages, ev
 
 Optional extras stay off until you turn them on: a snowdrift along the bottom, flakes that move away from the pointer, and a row of lights on the top edge.
 
-Visitors who ask the system for less motion do not see the snow. You can also give them a small button that remembers the choice in that browser.
+By default, visitors who ask the system for less motion do not see the snow. You can change that on the Visitors tab. You can also give them a small button that remembers the choice in that browser.
 
 The settings page has a live preview. Presets fill the effect fields. Nothing is saved until you press Save changes.
 
@@ -59,7 +59,7 @@ The script loads only on views where snow is allowed. It uses one canvas and pau
 
 = What happens when a visitor prefers reduced motion? =
 
-Snow stays hidden for that visitor. The option is on by default. Turn it off on the Visitors tab if you want snow anyway.
+By default, visitors who ask the system for less motion do not see the snow. You can change that on the Visitors tab.
 
 = I use a caching plugin. Will snow ignore the end date? =
 
@@ -87,6 +87,13 @@ No. There is no tracking, no remote font, and no request to another site.
 6. The visitor button on a narrow screen.
 
 == Changelog ==
+
+= 2.0.1 =
+* Shortcode and block content is escaped on every return path, including when snow is off.
+* Locale .po and .mo files are not in the package. WordPress loads translations.
+* The description and the FAQ match the code: visitors who prefer reduced motion do not see snow by default, and the Visitors tab can change that.
+* Front assets register on init, so the browser still receives the snow config when a block theme renders the page first.
+* Tested up to WordPress 7.2.
 
 = 2.0.0 =
 * Rewrite. Settings moved to Settings, Falling Snow.
