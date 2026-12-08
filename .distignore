@@ -1,0 +1,17 @@
+.git
+.github
+.wordpress-org
+node_modules
+vendor
+tests
+bin
+dist
+composer.json
+composer.lock
+phpcs.xml.dist
+phpcs.xml
+.gitignore
+.distignore
+.phpcs-cache
+*.zip
+.DS_Store

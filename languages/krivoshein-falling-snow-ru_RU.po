@@ -1,0 +1,474 @@
+# Copyright (C) 2026 Aleksey Krivoshein
+# This file is distributed under the GPLv2 or later.
+msgid ""
+msgstr ""
+"Project-Id-Version: Krivoshein Falling Snow 2.0.0\n"
+"Report-Msgid-Bugs-To: https://github.com/A-Krivoshen/falling-snow/issues\n"
+"Last-Translator: FULL NAME <EMAIL@ADDRESS>\n"
+"Language-Team: Russian\n"
+"Language: ru_RU\n"
+"MIME-Version: 1.0\n"
+"Content-Type: text/plain; charset=UTF-8\n"
+"Content-Transfer-Encoding: 8bit\n"
+"POT-Creation-Date: 2026-12-08T06:37:42+00:00\n"
+"PO-Revision-Date: 2026-12-08 09:40+0300\n"
+"X-Generator: WP-CLI 2.12.0\n"
+"X-Domain: krivoshein-falling-snow\n"
+"Plural-Forms: nplurals=3; plural=(n%10==1 && n%100!=11 ? 0 : n%10>=2 && n%10<=4 && (n%100<10 || n%100>=20) ? 1 : 2);\n"
+
+#. Plugin Name of the plugin
+#: krivoshein-falling-snow.php
+#: includes/class-krivoshein-snow-plugin.php:55
+#: includes/class-krivoshein-snow-settings.php:188
+msgid "Krivoshein Falling Snow"
+msgstr "Krivoshein Falling Snow"
+
+#. Plugin URI of the plugin
+#: krivoshein-falling-snow.php
+msgid "https://github.com/A-Krivoshen/falling-snow"
+msgstr "https://github.com/A-Krivoshen/falling-snow"
+
+#. Description of the plugin
+#: krivoshein-falling-snow.php
+msgid "Falling snow for WordPress with depth, wind, and a holiday schedule."
+msgstr "Падающий снег для WordPress: глубина, ветер и праздничное расписание."
+
+#. Author of the plugin
+#: krivoshein-falling-snow.php
+msgid "Aleksey Krivoshein"
+msgstr "Aleksey Krivoshein"
+
+#. Author URI of the plugin
+#: krivoshein-falling-snow.php
+msgid "https://krivoshein.site"
+msgstr "https://krivoshein.site"
+
+#: includes/class-krivoshein-snow-frontend.php:252
+msgid "Turn snow off"
+msgstr "Выключить снег"
+
+#: includes/class-krivoshein-snow-frontend.php:253
+msgid "Turn snow on"
+msgstr "Включить снег"
+
+#: includes/class-krivoshein-snow-plugin.php:56
+msgid "Falling Snow"
+msgstr "Падающий снег"
+
+#: includes/class-krivoshein-snow-plugin.php:123
+msgid "Settings"
+msgstr "Настройки"
+
+#: includes/class-krivoshein-snow-presets.php:25
+msgid "Light snow"
+msgstr "Лёгкий снежок"
+
+#: includes/class-krivoshein-snow-presets.php:42
+msgid "Snowfall"
+msgstr "Снегопад"
+
+#: includes/class-krivoshein-snow-presets.php:59
+msgid "Blizzard"
+msgstr "Метель"
+
+#: includes/class-krivoshein-snow-presets.php:76
+msgid "Magic"
+msgstr "Волшебный"
+
+#: includes/class-krivoshein-snow-presets.php:93
+msgid "Minimal"
+msgstr "Минимализм"
+
+#: includes/class-krivoshein-snow-settings.php:194
+msgid "The preview follows the form. It does not wait for the holiday dates."
+msgstr "Предпросмотр повторяет форму и не ждёт праздничных дат."
+
+#: includes/class-krivoshein-snow-settings.php:200
+msgid "Effect"
+msgstr "Эффект"
+
+#: includes/class-krivoshein-snow-settings.php:201
+msgid "Display"
+msgstr "Показ"
+
+#: includes/class-krivoshein-snow-settings.php:202
+msgid "Schedule"
+msgstr "Расписание"
+
+#: includes/class-krivoshein-snow-settings.php:203
+msgid "Extra effects"
+msgstr "Доп. эффекты"
+
+#: includes/class-krivoshein-snow-settings.php:204
+msgid "Visitors"
+msgstr "Для посетителей"
+
+#: includes/class-krivoshein-snow-settings.php:213
+msgid "A preset fills the effect fields below. Save when you are happy with them."
+msgstr "Пресет заполняет поля эффекта ниже. Сохраните, когда результат устроит."
+
+#: includes/class-krivoshein-snow-settings.php:216
+#: blocks/snow/edit.js:18
+msgid "Snow"
+msgstr "Снег"
+
+#: includes/class-krivoshein-snow-settings.php:218
+msgid "Show snow"
+msgstr "Показывать снег"
+
+#: includes/class-krivoshein-snow-settings.php:222
+#: includes/class-krivoshein-snow-settings.php:395
+msgid "Colors"
+msgstr "Цвета"
+
+#: includes/class-krivoshein-snow-settings.php:234
+msgid "Up to three colors. Each flake picks one. Leave the extra fields empty to use the first color only."
+msgstr "До трёх цветов. Каждая снежинка берёт один. Пустые поля не используются, остаётся первый цвет."
+
+#: includes/class-krivoshein-snow-settings.php:238
+msgid "Shape"
+msgstr "Форма"
+
+#: includes/class-krivoshein-snow-settings.php:244
+msgid "Mix"
+msgstr "Смесь"
+
+#: includes/class-krivoshein-snow-settings.php:245
+msgid "Dots"
+msgstr "Точки"
+
+#: includes/class-krivoshein-snow-settings.php:246
+msgid "Flakes"
+msgstr "Снежинки"
+
+#: includes/class-krivoshein-snow-settings.php:255
+msgid "Amount"
+msgstr "Количество"
+
+#: includes/class-krivoshein-snow-settings.php:256
+msgid "Speed"
+msgstr "Скорость"
+
+#: includes/class-krivoshein-snow-settings.php:257
+msgid "Smallest size"
+msgstr "Минимальный размер"
+
+#: includes/class-krivoshein-snow-settings.php:258
+msgid "Largest size"
+msgstr "Максимальный размер"
+
+#: includes/class-krivoshein-snow-settings.php:259
+msgid "Opacity"
+msgstr "Прозрачность"
+
+#: includes/class-krivoshein-snow-settings.php:260
+msgid "Wind"
+msgstr "Ветер"
+
+#: includes/class-krivoshein-snow-settings.php:261
+msgid "Layer order"
+msgstr "Порядок слоя"
+
+#: includes/class-krivoshein-snow-settings.php:264
+#: includes/class-krivoshein-snow-settings.php:418
+msgid "Motion"
+msgstr "Движение"
+
+#: includes/class-krivoshein-snow-settings.php:266
+msgid "Rotate flakes"
+msgstr "Вращать снежинки"
+
+#: includes/class-krivoshein-snow-settings.php:268
+msgid "Sway as they fall"
+msgstr "Покачивать при падении"
+
+#: includes/class-krivoshein-snow-settings.php:270
+msgid "Add gusts of wind"
+msgstr "Добавить порывы ветра"
+
+#: includes/class-krivoshein-snow-settings.php:274
+msgid "Depth"
+msgstr "Глубина"
+
+#: includes/class-krivoshein-snow-settings.php:276
+msgid "Two layers"
+msgstr "Два слоя"
+
+#: includes/class-krivoshein-snow-settings.php:277
+msgid "Three layers"
+msgstr "Три слоя"
+
+#: includes/class-krivoshein-snow-settings.php:286
+msgid "Where"
+msgstr "Где показывать"
+
+#: includes/class-krivoshein-snow-settings.php:292
+msgid "The whole site"
+msgstr "Весь сайт"
+
+#: includes/class-krivoshein-snow-settings.php:293
+msgid "The front page only"
+msgstr "Только главная"
+
+#: includes/class-krivoshein-snow-settings.php:294
+msgid "Only these pages and posts"
+msgstr "Только выбранные страницы и записи"
+
+#: includes/class-krivoshein-snow-settings.php:295
+msgid "Everywhere except these pages and posts"
+msgstr "Везде, кроме выбранных страниц и записей"
+
+#: includes/class-krivoshein-snow-settings.php:296
+msgid "Selected post types"
+msgstr "Выбранные типы записей"
+
+#: includes/class-krivoshein-snow-settings.php:305
+msgid "Include IDs"
+msgstr "ID для показа"
+
+#: includes/class-krivoshein-snow-settings.php:308
+msgid "One ID per line. Used when \"Only these pages and posts\" is selected."
+msgstr "Один ID на строку. Нужен, когда выбран пункт «Только выбранные страницы и записи»."
+
+#: includes/class-krivoshein-snow-settings.php:312
+msgid "Exclude IDs"
+msgstr "ID для исключения"
+
+#: includes/class-krivoshein-snow-settings.php:318
+msgid "Post types"
+msgstr "Типы записей"
+
+#: includes/class-krivoshein-snow-settings.php:335
+msgid "Phones"
+msgstr "Телефоны"
+
+#: includes/class-krivoshein-snow-settings.php:337
+msgid "Show snow on small screens"
+msgstr "Показывать снег на маленьких экранах"
+
+#: includes/class-krivoshein-snow-settings.php:340
+msgid "Amount on phones"
+msgstr "Количество на телефонах"
+
+#: includes/class-krivoshein-snow-settings.php:342
+msgid "Logged-in people"
+msgstr "Вошедшие пользователи"
+
+#: includes/class-krivoshein-snow-settings.php:344
+msgid "Hide snow for logged-in users"
+msgstr "Скрывать снег для вошедших пользователей"
+
+#: includes/class-krivoshein-snow-settings.php:353
+msgid "Dates"
+msgstr "Даты"
+
+#: includes/class-krivoshein-snow-settings.php:355
+msgid "Only between these dates"
+msgstr "Только в этом промежутке"
+
+#. translators: %s: site timezone string.
+#: includes/class-krivoshein-snow-settings.php:361
+#, php-format
+msgid "Uses the site timezone (%s). A range that starts in December and ends in January is fine. The browser checks the date too, so a page cache does not keep snow on past the end date."
+msgstr "Часовой пояс сайта: %s. Промежуток с декабря по январь допустим. Браузер тоже проверяет дату, поэтому кэш страницы не оставит снег после конца срока."
+
+#: includes/class-krivoshein-snow-settings.php:370
+msgid "Starts"
+msgstr "Начало"
+
+#: includes/class-krivoshein-snow-settings.php:374
+msgid "Ends"
+msgstr "Конец"
+
+#: includes/class-krivoshein-snow-settings.php:383
+msgid "Snowdrift"
+msgstr "Сугроб"
+
+#: includes/class-krivoshein-snow-settings.php:384
+msgid "Pile a little snow along the bottom"
+msgstr "Собрать немного снега у нижнего края"
+
+#: includes/class-krivoshein-snow-settings.php:387
+msgid "Pointer"
+msgstr "Курсор"
+
+#: includes/class-krivoshein-snow-settings.php:388
+msgid "Flakes move away from the pointer"
+msgstr "Снежинки отодвигаются от курсора"
+
+#: includes/class-krivoshein-snow-settings.php:391
+msgid "Lights"
+msgstr "Гирлянда"
+
+#: includes/class-krivoshein-snow-settings.php:393
+msgid "Hang lights along the top"
+msgstr "Повесить гирлянду вдоль верхнего края"
+
+#: includes/class-krivoshein-snow-settings.php:400
+msgid "Classic"
+msgstr "Классическая"
+
+#: includes/class-krivoshein-snow-settings.php:401
+msgid "Warm"
+msgstr "Тёплая"
+
+#: includes/class-krivoshein-snow-settings.php:402
+msgid "Cool"
+msgstr "Холодная"
+
+#: includes/class-krivoshein-snow-settings.php:403
+msgid "Rainbow"
+msgstr "Радужная"
+
+#: includes/class-krivoshein-snow-settings.php:419
+msgid "Hide snow when the system asks for less motion"
+msgstr "Скрывать снег, если система просит меньше движения"
+
+#: includes/class-krivoshein-snow-settings.php:422
+msgid "Visitor button"
+msgstr "Кнопка для посетителя"
+
+#: includes/class-krivoshein-snow-settings.php:424
+msgid "Let visitors turn snow off"
+msgstr "Разрешить посетителю выключить снег"
+
+#: includes/class-krivoshein-snow-settings.php:425
+msgid "The choice is saved in this browser only."
+msgstr "Выбор сохранится только в этом браузере."
+
+#: includes/class-krivoshein-snow-settings.php:427
+msgid "Corner"
+msgstr "Угол"
+
+#: includes/class-krivoshein-snow-settings.php:432
+msgid "Bottom left"
+msgstr "Слева снизу"
+
+#: includes/class-krivoshein-snow-settings.php:433
+msgid "Bottom right"
+msgstr "Справа снизу"
+
+#: includes/class-krivoshein-snow-settings.php:434
+msgid "Top left"
+msgstr "Слева сверху"
+
+#: includes/class-krivoshein-snow-settings.php:435
+msgid "Top right"
+msgstr "Справа сверху"
+
+#: includes/class-krivoshein-snow-settings.php:443
+msgid "Look"
+msgstr "Вид"
+
+#: includes/class-krivoshein-snow-settings.php:448
+msgid "Text"
+msgstr "Текст"
+
+#: includes/class-krivoshein-snow-settings.php:449
+msgid "Icon"
+msgstr "Значок"
+
+#: includes/class-krivoshein-snow-settings.php:461
+msgid "Save changes"
+msgstr "Сохранить изменения"
+
+#: includes/class-krivoshein-snow-settings.php:465
+msgid "Reset and backup"
+msgstr "Сброс и копия"
+
+#: includes/class-krivoshein-snow-settings.php:467
+msgid "Export JSON"
+msgstr "Экспорт JSON"
+
+#: includes/class-krivoshein-snow-settings.php:472
+msgid "Import JSON"
+msgstr "Импорт JSON"
+
+#: includes/class-krivoshein-snow-settings.php:474
+msgid "Import"
+msgstr "Импортировать"
+
+#: includes/class-krivoshein-snow-settings.php:479
+msgid "Reset to defaults"
+msgstr "Сбросить по умолчанию"
+
+#: includes/class-krivoshein-snow-settings.php:491
+msgid "Settings were reset."
+msgstr "Настройки сброшены."
+
+#: includes/class-krivoshein-snow-settings.php:515
+msgid "Choose a JSON file first."
+msgstr "Сначала выберите файл JSON."
+
+#: includes/class-krivoshein-snow-settings.php:521
+msgid "The upload did not arrive."
+msgstr "Файл не дошёл."
+
+#: includes/class-krivoshein-snow-settings.php:526
+msgid "That file is too large."
+msgstr "Файл слишком большой."
+
+#: includes/class-krivoshein-snow-settings.php:532
+msgid "That file is not valid JSON."
+msgstr "Это не корректный JSON."
+
+#: includes/class-krivoshein-snow-settings.php:536
+msgid "Settings imported."
+msgstr "Настройки импортированы."
+
+#: includes/class-krivoshein-snow-settings.php:546
+msgid "Sorry, you are not allowed to manage these settings."
+msgstr "У вас нет прав менять эти настройки."
+
+#: assets/js/admin.js:186
+msgid "Reset all settings to the defaults?"
+msgstr "Сбросить все настройки к значениям по умолчанию?"
+
+#: blocks/snow/edit.js:20
+msgid "Density"
+msgstr "Плотность"
+
+#: blocks/snow/edit.js:23
+msgid "Low"
+msgstr "Низкая"
+
+#: blocks/snow/edit.js:24
+msgid "Normal"
+msgstr "Обычная"
+
+#: blocks/snow/edit.js:25
+msgid "High"
+msgstr "Высокая"
+
+#: blocks/snow/edit.js:34
+msgid "On the site, this area uses the same snow settings as the plugin."
+msgstr "На сайте эта область использует те же настройки снега, что и плагин."
+
+#: blocks/snow/edit.js:38
+msgid "Snow in a block"
+msgstr "Снег в блоке"
+
+#: blocks/snow/block.json
+msgctxt "block title"
+msgid "Snow in a block"
+msgstr "Снег в блоке"
+
+#: blocks/snow/block.json
+msgctxt "block description"
+msgid "Draw snow inside this section."
+msgstr "Нарисовать снег внутри этой секции."
+
+#: blocks/snow/block.json
+msgctxt "block keyword"
+msgid "snow"
+msgstr "снег"
+
+#: blocks/snow/block.json
+msgctxt "block keyword"
+msgid "winter"
+msgstr "зима"
+
+#: blocks/snow/block.json
+msgctxt "block keyword"
+msgid "christmas"
+msgstr "рождество"

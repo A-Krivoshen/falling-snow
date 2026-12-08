@@ -1,0 +1,38 @@
+<?xml version="1.0"?>
+<ruleset name="Krivoshein Falling Snow">
+	<description>WordPress coding standards for Krivoshein Falling Snow.</description>
+
+	<file>.</file>
+	<exclude-pattern>/vendor/*</exclude-pattern>
+	<exclude-pattern>/dist/*</exclude-pattern>
+	<exclude-pattern>/tests/*</exclude-pattern>
+	<exclude-pattern>/node_modules/*</exclude-pattern>
+
+	<arg value="s"/>
+	<arg name="extensions" value="php"/>
+	<arg name="colors"/>
+
+	<config name="testVersion" value="7.4-"/>
+	<config name="minimum_supported_wp_version" value="6.2"/>
+
+	<rule ref="WordPress"/>
+	<rule ref="PHPCompatibilityWP"/>
+
+	<rule ref="WordPress.NamingConventions.PrefixAllGlobals">
+		<properties>
+			<property name="prefixes" type="array">
+				<element value="krivoshein_snow"/>
+				<element value="Krivoshein_Snow"/>
+				<element value="KRIVOSHEIN_SNOW"/>
+			</property>
+		</properties>
+	</rule>
+
+	<rule ref="WordPress.WP.I18n">
+		<properties>
+			<property name="text_domain" type="array">
+				<element value="krivoshein-falling-snow"/>
+			</property>
+		</properties>
+	</rule>
+</ruleset>
