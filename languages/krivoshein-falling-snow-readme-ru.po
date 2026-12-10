@@ -1,0 +1,231 @@
+# Translation of Plugins - Krivoshein Falling Snow - Stable Readme (latest release) in Russian
+# This file is distributed under the same license as the Plugins - Krivoshein Falling Snow - Stable Readme (latest release) package.
+msgid ""
+msgstr ""
+"PO-Revision-Date: 2026-12-10 12:10+0300\n"
+"Last-Translator: Aleksey Krivoshein <https://krivoshein.site>\n"
+"Language-Team: Russian\n"
+"MIME-Version: 1.0\n"
+"Content-Type: text/plain; charset=UTF-8\n"
+"Content-Transfer-Encoding: 8bit\n"
+"Plural-Forms: nplurals=3; plural=(n % 10 == 1 && n % 100 != 11) ? 0 : ((n % 10 >= 2 && n % 10 <= 4 && (n % 100 < 12 || n % 100 > 14)) ? 1 : 2);\n"
+"X-Generator: GlotPress/4.1.0\n"
+"Language: ru\n"
+"Project-Id-Version: Plugins - Krivoshein Falling Snow - Stable Readme (latest release)\n"
+
+#. Short description.
+#, gp-priority: high
+msgid "Canvas snow with depth, wind, and a holiday schedule. One block can snow inside a single section."
+msgstr "Снег на canvas: глубина, ветер и праздничное расписание. Один блок включает снег только внутри секции."
+
+#. Plugin name.
+#, gp-priority: high
+msgid "Krivoshein Falling Snow"
+msgstr "Krivoshein Falling Snow"
+
+#. Found in faq paragraph.
+msgid "No. There is no tracking, no remote font, and no request to another site."
+msgstr "Нет. Плагин ничего не отслеживает, не загружает чужие шрифты и не обращается к другим сайтам."
+
+#. Found in faq paragraph.
+msgid "Yes. Add the Snow in a block block, or use the shortcode around that section."
+msgstr "Да. Добавьте блок «Снег в блоке» или оберните секцию шорткодом."
+
+#. Found in faq paragraph.
+msgid "Turn on the visitor button under Visitors. It sits in a corner you choose. The choice is stored in that browser only."
+msgstr "Включите кнопку посетителя на вкладке «Посетители». Она стоит в выбранном углу. Выбор запоминается только в этом браузере."
+
+#. Found in faq paragraph.
+msgid "No. The saved page still includes the script, and the script checks the site timezone and the date window in the browser. After 15 January the canvas is not started."
+msgstr "Нет. В сохранённой странице скрипт остаётся и проверяет часовой пояс сайта и окно дат прямо в браузере. После 15 января снег не запускается."
+
+#. Found in faq paragraph.
+msgid "By default, visitors who ask the system for less motion do not see the snow. You can change that on the Visitors tab."
+msgstr "По умолчанию посетители, которые просят у системы меньше движения, снег не видят. Это меняется на вкладке «Посетители»."
+
+#. Found in faq paragraph.
+msgid "The script loads only on views where snow is allowed. It uses one canvas and pauses while the tab is hidden. A block pauses when it is off screen. On a phone, the default amount is lower. If frames start to drop, the script removes flakes until the rate recovers."
+msgstr "Скрипт загружается только там, где снег разрешён. Он использует один холст и ставится на паузу, пока вкладка скрыта. Блок ставится на паузу за пределами экрана. На телефоне количество по умолчанию меньше. Если кадры начинают пропадать, скрипт убирает снежинки, пока скорость не восстановится."
+
+#. Found in faq header.
+msgid "Does the plugin phone home?"
+msgstr "Плагин отправляет данные наружу?"
+
+#. Found in faq header.
+msgid "Can I show snow in one section instead of the whole page?"
+msgstr "Можно показать снег в одной секции, а не на всей странице?"
+
+#. Found in faq header.
+msgid "How does a visitor turn the snow off?"
+msgstr "Как посетителю выключить снег?"
+
+#. Found in faq header.
+msgid "I use a caching plugin. Will snow ignore the end date?"
+msgstr "Стоит плагин кэша. Снег проигнорирует дату окончания?"
+
+#. Found in faq header.
+msgid "What happens when a visitor prefers reduced motion?"
+msgstr "Что, если посетитель просит меньше движения?"
+
+#. Found in faq header.
+msgid "Will this slow the site down?"
+msgstr "Сайт из-за этого замедлится?"
+
+#. Found in installation paragraph.
+msgid "On a first run after version 1.3, the old on/off switch, color, and amount are copied over. You do not need to deactivate the plugin for that copy to happen."
+msgstr "При первом запуске после версии 1.3 старые переключатель, цвет и количество копируются. Для этого плагин не нужно деактивировать."
+
+#. Found in installation list item.
+msgid "Pick a preset or edit the fields, then save."
+msgstr "Выберите пресет или поправьте поля, затем сохраните."
+
+#. Found in installation list item.
+msgid "Open Settings, Falling Snow."
+msgstr "Откройте «Настройки», «Падающий снег»."
+
+#. Found in installation list item.
+msgid "Activate Krivoshein Falling Snow."
+msgstr "Активируйте Krivoshein Falling Snow."
+
+#. Found in installation list item.
+msgid "Upload the plugin folder to <code>/wp-content/plugins/</code>, or install the zip from the Plugins screen."
+msgstr "Загрузите папку плагина в <code>/wp-content/plugins/</code> или установите zip на экране «Плагины»."
+
+#. Found in description paragraph.
+msgid "Put snow inside one section with the Snow in a block block, or wrap content in the shortcode:"
+msgstr "Снег в одной секции даёт блок «Снег в блоке». Можно обернуть содержимое шорткодом:"
+
+#. Found in description paragraph.
+msgid "The plugin does not call other servers, load remote fonts, or add notices across the admin."
+msgstr "Плагин не обращается к другим серверам, не грузит чужие шрифты и не раскидывает уведомления по консоли."
+
+#. Found in description paragraph.
+msgid "The settings page has a live preview. Presets fill the effect fields. Nothing is saved until you press Save changes."
+msgstr "На странице настроек есть живое превью. Пресеты заполняют поля эффекта. Ничего не сохраняется, пока вы не нажмёте «Сохранить изменения»."
+
+#. Found in description paragraph.
+msgid "By default, visitors who ask the system for less motion do not see the snow. You can change that on the Visitors tab. You can also give them a small button that remembers the choice in that browser."
+msgstr "По умолчанию посетители, которые просят у системы меньше движения, снег не видят. Это меняется на вкладке «Посетители». Им можно дать маленькую кнопку, которая запоминает выбор в этом браузере."
+
+#. Found in description paragraph.
+msgid "Optional extras stay off until you turn them on: a snowdrift along the bottom, flakes that move away from the pointer, and a row of lights on the top edge."
+msgstr "Дополнительные вещи выключены, пока вы их не включите: сугроб вдоль низа, снежинки, которые отходят от курсора, и гирлянда по верхнему краю."
+
+#. Found in description paragraph.
+msgid "Where it shows is up to you: the whole site, the front page, a list of pages, every page except a few, or selected post types. Phones can use a smaller amount. If the frame rate drops, the script draws fewer flakes."
+msgstr "Где показывать, решаете вы: весь сайт, главная, список страниц, все страницы кроме нескольких или выбранные типы записей. На телефонах количество может быть меньше. Если частота кадров падает, скрипт рисует меньше снежинок."
+
+#. Found in description paragraph.
+msgid "A date window defaults to 1 December through 15 January and follows the site timezone. A range that starts in December and ends in January is valid. The browser checks the date again, so a page cache does not leave snow running in July."
+msgstr "Окно дат по умолчанию с 1 декабря по 15 января и следует часовому поясу сайта. Диапазон с декабря по январь допустим. Браузер проверяет дату ещё раз, поэтому кэш страницы не оставит снег в июле."
+
+#. Found in description paragraph.
+msgid "Krivoshein Falling Snow draws snow on the site with canvas. Dots and six-point flakes can mix. Far flakes are smaller and slower. Near flakes are larger and softer. Wind can gust, flakes can sway and spin, and the whole layer stays out of the way of clicks."
+msgstr "Krivoshein Falling Snow рисует снег на сайте через canvas. Точки и шестилучевые снежинки можно смешивать. Дальние меньше и медленнее. Ближние крупнее и мягче. Ветер может идти порывами, снежинки покачиваются и крутятся, а весь слой не мешает кликам."
+
+#. Found in description header.
+msgid "Hooks"
+msgstr "Хуки"
+
+#. Found in description header.
+msgid "Block and shortcode"
+msgstr "Блок и шорткод"
+
+#. Screenshot description.
+msgid "The visitor button on a narrow screen."
+msgstr "Кнопка посетителя на узком экране."
+
+#. Screenshot description.
+msgid "The snow block in the editor."
+msgstr "Блок снега в редакторе."
+
+#. Screenshot description.
+msgid "Presets on the Effect tab."
+msgstr "Пресеты на вкладке «Эффект»."
+
+#. Screenshot description.
+msgid "Settings with the live preview."
+msgstr "Настройки с живым превью."
+
+#. Screenshot description.
+msgid "Snow on a dark page."
+msgstr "Снег на тёмной странице."
+
+#. Screenshot description.
+msgid "Snow on a light page."
+msgstr "Снег на светлой странице."
+
+#. Found in changelog list item.
+#, gp-priority: low
+msgid "Moved the flake markup to the footer."
+msgstr "Разметка снежинок перенесена в подвал."
+
+#. Found in changelog list item.
+#, gp-priority: low
+msgid "Added a README and adjusted flake timing."
+msgstr "Добавлен README, поправлено время снежинок."
+
+#. Found in changelog list item.
+#, gp-priority: low
+msgid "Added a color setting. Snow assets load only when the effect is turned on."
+msgstr "Добавлена настройка цвета. Файлы снега грузятся, только когда эффект включён."
+
+#. Found in changelog list item.
+#, gp-priority: low
+msgid "On the first load, the 1.3 on/off switch, color, and amount are copied into the new settings."
+msgstr "При первой загрузке переключатель, цвет и количество из версии 1.3 копируются в новые настройки."
+
+#. Found in changelog list item.
+#, gp-priority: low
+msgid "Shortcode <code>[krivoshein_snow]</code> and the Snow in a block block."
+msgstr "Шорткод <code>[krivoshein_snow]</code> и блок «Снег в блоке»."
+
+#. Found in changelog list item.
+#, gp-priority: low
+msgid "Presets, a live preview, JSON export and import, a visitor switch, and reduced motion."
+msgstr "Пресеты, живое превью, экспорт и импорт JSON, переключатель для посетителя и учёт меньшего движения."
+
+#. Found in changelog list item.
+#, gp-priority: low
+msgid "Optional snowdrift, pointer push, and lights. All three stay off until you enable them."
+msgstr "По желанию: сугроб, отталкивание от курсора и гирлянда. Все три выключены, пока их не включить."
+
+#. Found in changelog list item.
+#, gp-priority: low
+msgid "Holiday dates, including a range that crosses 1 January, checked again in the browser."
+msgstr "Праздничные даты, включая диапазон через 1 января, снова проверяются в браузере."
+
+#. Found in changelog list item.
+#, gp-priority: low
+msgid "Canvas dots and six-point flakes, with depth, wind, gusts, sway, and spin."
+msgstr "Точки и шестилучевые снежинки на canvas, с глубиной, ветром, порывами, покачиванием и вращением."
+
+#. Found in changelog list item.
+#, gp-priority: low
+msgid "Rewrite. Settings moved to Settings, Falling Snow."
+msgstr "Плагин переписан. Настройки переехали в «Настройки», «Падающий снег»."
+
+#. Found in changelog list item.
+#, gp-priority: low
+msgid "Tested up to WordPress 7.2."
+msgstr "Проверено до WordPress 7.2."
+
+#. Found in changelog list item.
+#, gp-priority: low
+msgid "Front assets register on init, so the browser still receives the snow config when a block theme renders the page first."
+msgstr "Скрипты и стили регистрируются на init, поэтому настройки снега доходят до браузера, даже если блочная тема выводит страницу раньше."
+
+#. Found in changelog list item.
+#, gp-priority: low
+msgid "The description and the FAQ match the code: visitors who prefer reduced motion do not see snow by default, and the Visitors tab can change that."
+msgstr "Описание и FAQ совпадают с кодом: посетители с запросом меньшего движения по умолчанию снег не видят, вкладка «Посетители» это меняет."
+
+#. Found in changelog list item.
+#, gp-priority: low
+msgid "Locale .po and .mo files are not in the package. WordPress loads translations."
+msgstr "Файлов .po и .mo в пакете нет. Переводы загружает WordPress."
+
+#. Found in changelog list item.
+#, gp-priority: low
+msgid "Shortcode and block content is escaped on every return path, including when snow is off."
+msgstr "Содержимое шорткода и блока экранируется при любом возврате, в том числе когда снег выключен."
