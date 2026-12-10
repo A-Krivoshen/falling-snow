@@ -1,0 +1,19 @@
+.krivoshein-snow-block {
+	padding: 0.75rem 0.9rem 1rem;
+	border: 1px dashed #8aa0b4;
+	border-radius: 2px;
+}
+
+.krivoshein-snow-block__frame {
+	margin: 0 0 0.65rem;
+	padding: 0;
+	color: #50575e;
+	font-size: 12px;
+	font-weight: 600;
+}
+
+.krivoshein-snow-editor-note {
+	margin: 0.5rem 0 0;
+	color: #50575e;
+	font-size: 12px;
+}

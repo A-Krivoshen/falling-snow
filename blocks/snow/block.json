@@ -1,0 +1,24 @@
+{
+	"apiVersion": 3,
+	"name": "krivoshein-snow/snow",
+	"title": "Snow in a block",
+	"category": "design",
+	"icon": "snow",
+	"description": "Draw snow inside this section.",
+	"keywords": [ "snow", "winter", "christmas" ],
+	"textdomain": "krivoshein-falling-snow",
+	"attributes": {
+		"density": {
+			"type": "string",
+			"default": "normal"
+		}
+	},
+	"supports": {
+		"html": false,
+		"align": [ "wide", "full" ],
+		"anchor": true
+	},
+	"editorScript": "krivoshein-snow-editor",
+	"editorStyle": "file:./editor.css",
+	"style": "file:./style.css"
+}
